@@ -1,0 +1,40 @@
+.bg-light-blue {
+    background-color: #add8e6;
+}
+
+.bg-dark-blue {
+    background-color: #003366;
+}
+
+.bg-dark-blue h2,
+.bg-dark-blue p {
+    background-color: #003366;
+    color: white;
+}
+
+.blue-border {
+    border: #003366 solid 5px;
+}
+
+.blue-text h2,
+.blue-text h3,
+.blue-text p {
+    color: #003366;
+}
+
+.nav-link {
+    color: #003366; 
+}
+
+.nav-pills .nav-link.active, .nav-pills .show >.nav-link {
+    background-color: #003366; 
+    color: white;
+}
+
+#skills {
+    scroll-margin-top: 70px;
+}
+
+#projects {
+    scroll-margin-top: 100px;
+}
